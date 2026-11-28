@@ -1,6 +1,6 @@
 {
-  "name": "なぞりカメラ",
-  "short_name": "なぞりカメラ",
+  "name": "Tracy",
+  "short_name": "Tracy",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
